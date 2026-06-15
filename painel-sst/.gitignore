@@ -1,0 +1,12 @@
+# Backups exportados pelo app
+*.json
+!package.json
+# Sistema
+.DS_Store
+Thumbs.db
+# Editores
+.vscode/
+.idea/
+# Logs
+*.log
+node_modules/
